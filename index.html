@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sethupathi M | Cyber Security & Ethical Hacking Portfolio</title>
+  <meta name="description" content="Portfolio of Sethupathi M – Cyber Security Professional & Ethical Hacker." />
+  <meta property="og:title" content="Sethupathi M | Cyber Security Portfolio" />
+  <meta property="og:description" content="Portfolio of Sethupathi M – Cyber Security Professional & Ethical Hacker." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+  <style>
+    /* same styles as before */
+    :root {
+      --bg: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #2563eb;
+      --primary-contrast: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --shadow: 0 10px 25px rgba(0,0,0,0.06);
+      --radius: 16px;
+    }
+    [data-theme="dark"] {
+      --bg: #0b1220;
+      --text: #e6edf6;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-contrast: #0b1220;
+      --surface: #0f172a;
+      --border: #1f2937;
+      --shadow: 0 10px 25px rgba(0,0,0,0.35);
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Inter, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    .container { width: min(1100px, 92%); margin: 0 auto; }
+    header { position: sticky; top:0; background: var(--surface); border-bottom: 1px solid var(--border); z-index: 50; }
+    .nav { display:flex; justify-content:space-between; align-items:center; padding:14px 0; }
+    .brand { font-weight:700; font-size:20px; }
+    .brand span { color: var(--primary); }
+    .nav-links { display:flex; gap:22px; }
+    .btn { padding:10px 16px; border-radius: var(--radius); border:1px solid var(--border); font-weight:600; cursor:pointer; }
+    .btn-primary { background: var(--primary); color: var(--primary-contrast); border:none; }
+    section { padding:64px 0; }
+    .section-title { font-size:28px; margin-bottom:12px; }
+    .section-subtitle { color: var(--muted); margin-bottom:24px; }
+    .card { background: var(--surface); border:1px solid var(--border); border-radius: var(--radius); padding:20px; box-shadow: var(--shadow); }
+    footer { text-align:center; padding:20px 0; border-top:1px solid var(--border); color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#home" class="brand">🔐 <span>Sethupathi M</span></a>
+      <nav class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-primary" href="#contact">Hire Me</a>
+    </div>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="container">
+      <h1>Hi, I'm <span style="color:var(--primary);">Sethupathi M</span></h1>
+      <p>Cyber Security Enthusiast & Ethical Hacker. Passionate about securing digital landscapes, penetration testing, and ethical hacking methodologies.</p>
+      <a class="btn btn-primary" href="#projects">View My Work</a>
+    </div>
+  </main>
+
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="section-subtitle">Cyber Security Professional | Ethical Hacker</p>
+      <div class="card">
+        <p>I specialize in identifying vulnerabilities, securing systems, and performing penetration tests. With a strong background in network security and ethical hacking, I aim to safeguard organizations from evolving cyber threats.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="features">
+        <div class="card"><h3>Penetration Testing</h3><p>Experience in testing applications and networks for vulnerabilities.</p></div>
+        <div class="card"><h3>Network Security</h3><p>Strong understanding of firewalls, IDS/IPS, and secure configurations.</p></div>
+        <div class="card"><h3>Ethical Hacking Tools</h3><p>Proficient in Nmap, Metasploit, Burp Suite, Wireshark, and Kali Linux.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="features">
+        <div class="card"><h3>Web Application Security</h3><p>Performed penetration testing on web apps to identify OWASP Top 10 vulnerabilities.</p></div>
+        <div class="card"><h3>Network Vulnerability Assessment</h3><p>Conducted scans and hardened enterprise-level networks against attacks.</p></div>
+        <div class="card"><h3>CTF Challenges</h3><p>Participated and ranked in Capture The Flag competitions showcasing problem-solving skills.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <p class="section-subtitle">Let's work together! Reach out via the form below.</p>
+      <form class="form" id="contactForm">
+        <input class="input" type="text" name="name" placeholder="Your Name" required />
+        <input class="input" type="email" name="email" placeholder="Your Email" required />
+        <textarea class="input" name="message" placeholder="Your Message" required></textarea>
+        <button class="btn btn-primary" type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>© <span id="year"></span> Sethupathi M | Cyber Security Portfolio</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
